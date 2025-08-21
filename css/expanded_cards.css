@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Muli&display=swap");
+
+* {
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: "Muli", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  overflow: hidden; 
+  margin: auto;
+  background:linear-gradient(to right,rgb(37, 35, 53),rgb(80, 107, 141));
+}
+
+.container {
+  display: flex;
+  width: 70vw;
+
+}
+
+.panel {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 60vh;
+  border-radius: 50px;
+  color: #fff;
+  cursor: pointer;
+  flex: 0.5;
+  margin: 300px 10px 10px 10px;
+  position: relative;
+  transition: flex 0.7s ease-in;
+  -webkit-transition: all 700ms ease-in;
+
+   
+}
+.panel:hover{
+  flex: 3;
+}
+
+
+/* if you add some text on card */
+ /* .panel h3 {
+  font-size: 24px;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  margin: 0;
+  opacity: 0;
+}
+
+
+.panel:hover h3{
+  opacity: 1;
+  transition: all 0.4s ease;
+}  */
+
+
+@media (max-width: 1115px) {
+  .container {
+    width: 70vw;
+  }
+  
+  
+} 
+
